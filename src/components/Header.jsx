@@ -2,13 +2,12 @@ import React, { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 
 const Header = ({ activeSection }) => {
-  // Controls mobile menu visibility
+
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  // Tracks whether user has scrolled down
+
   const [hasScrolled, setHasScrolled] = useState(false);
 
-  // Update header style based on scroll position
   useEffect(() => {
     const handleScroll = () => {
       setHasScrolled(window.scrollY > 50);

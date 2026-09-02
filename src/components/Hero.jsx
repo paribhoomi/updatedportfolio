@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from 'react';
 
 const Hero = () => {
-  // Text that will appear with typing effect
-  const fullText = 'Front End Developer Machine Learning Enthusiast';
+  const fullText = 'AI engineer | Web Developer | Tech Enthusiast';
 
   // Text currently displayed on screen
   const [displayText, setDisplayText] = useState('');
@@ -34,23 +33,23 @@ const Hero = () => {
                  relative overflow-hidden"
     >
       {/* Space background */}
-     <div
-      className="absolute inset-0 bg-cover bg-center"
-      style={{
-      backgroundImage: 
-      "url('https://media.giphy.com/media/RHIKETUlUINYvV7CAO/giphy.gif')",
-      }}
-     />
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{
+          backgroundImage:
+            "url('https://media.giphy.com/media/RHIKETUlUINYvV7CAO/giphy.gif')",
+        }}
+      />
 
-{/* Dark overlay */}
-<div className="absolute inset-0 bg-black/60" />
+      {/* Dark overlay */}
+      <div className="absolute inset-0 bg-black/60" />
 
 
       <div className="container mx-auto px-6 text-center relative z-10">
         <h1 className="text-5xl md:text-7xl font-bold mb-4 text-white">
           Hi, I&apos;m{' '}
           <span className="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-            Pari 
+            Pari
           </span>
         </h1>
 

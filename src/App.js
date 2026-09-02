@@ -5,9 +5,13 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Contact from './components/Contact';
-import Footer from './components/Footer';
+import Footer from './components/Footer'; 
 
 const App = () => {
+
+  
+
+
   const [activeSection, setActiveSection] = useState('home');
 
   useEffect(() => {
@@ -35,6 +39,7 @@ const App = () => {
     <div className="bg-slate-900 text-white">
       <Header activeSection={activeSection} />
       <Hero />
+      
       <About />
       <Skills />
       <Projects />

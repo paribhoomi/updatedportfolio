@@ -15,9 +15,8 @@ const Projects = () => {
       demoLink: 'https://github.com/paribhoomi',
     },
     {
-      title: 'Market Analysis for Automotive Expansion ',
-      description:
-        'Analytics dashboard for Automotive Expansion metrics with real-time updates and data visualization.',
+      title: 'Demand Forecasting Application ',
+      description: 'Built high-accuracy XGBoost retail demand model.Optimized hyperparameters via RandomizedSearchCV.',
       technologies: ['Python', 'SQL', 'Tableu', 'Jypter'],
       imageUrl:
         'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop',
@@ -25,8 +24,8 @@ const Projects = () => {
       demoLink: 'https://github.com/paribhoomi',
     },
     {
-      title: 'Hotel Management System',
-      description: 'Implemented full CRUD operations with MySQL database integration and efficient data storage structure.',
+      title: 'AI Resume Analyser',
+      description: 'Architected an AI resume screener with ATS scoring, semantic gap analysis, and real-time feedback.',
       technologies: ['PYTHON', 'MySQL', 'Tkinter'],
       imageUrl:
         'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=250&fit=crop',
