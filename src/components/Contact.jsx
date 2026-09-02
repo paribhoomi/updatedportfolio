@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from "react";
 import { Mail, Github, Linkedin } from 'lucide-react';
 
 const Contact = () => {
@@ -32,14 +32,14 @@ const Contact = () => {
               </a>
 
               <a
-                 href="https://github.com/paribhoomi"
-                 target="_blank"
-                 rel="noopener noreferrer"
-                 className="flex items-center text-gray-300 hover:text-cyan-400"
+                href="https://github.com/paribhoomi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center text-gray-300 hover:text-cyan-400"
               >
-                  <Github className="w-6 h-6 mr-3" />
-                  github.com/paribhoomi
-                </a>
+                <Github className="w-6 h-6 mr-3" />
+                github.com/paribhoomi
+              </a>
 
 
               <a
